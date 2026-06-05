@@ -1,0 +1,6 @@
+{
+  "name": "PicShrink",
+  "description": "Bulk image compressor & converter to JPG under 200KB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
